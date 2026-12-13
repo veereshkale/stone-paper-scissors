@@ -62,3 +62,29 @@ img{
     border-radius: 1rem;
 }
 
+@media (max-width: 600px) {
+    .choices {
+        gap: clamp(0.5rem, 3vw, 1rem);
+    }
+
+    .choice {
+        width: min(28vw, 120px);
+        height: min(28vw, 120px);
+    }
+
+    .choice img {
+        width: 90%;
+        height: 90%;
+    }
+
+    .score-board {
+        gap: 2rem;
+    }
+
+    #msg {
+        display: inline-block;
+        max-width: calc(100vw - 3rem);
+        font-size: 1.15rem;
+    }
+}
+
